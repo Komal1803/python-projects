@@ -1,0 +1,11 @@
+# Ignore sensitive files
+passwords.json
+key.key
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
